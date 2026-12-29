@@ -2,6 +2,6 @@
 
 The finished BizOS AI apps for Android, Windows, Mac and Linux.
 
-Choose your device on the website: https://bizosai-app.pages.dev/download
+Choose your device on the website: https://bizosai.app/download
 
-On iPhone and iPad, use BizOS AI in the browser: https://bizosai.pages.dev
+On iPhone and iPad, use BizOS AI in the browser: https://my.bizosai.app
